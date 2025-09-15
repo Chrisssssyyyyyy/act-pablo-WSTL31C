@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Toggle Visibility</title>
+</head>
+<body>
+  <p id="secret">confidencial audit: 45,000,000php</p>
+  <button onclick="toggleText()">Hide Message</button>
+
+  <script>
+    function toggleText() {
+      let secret = document.getElementById("secret");
+      if (secret.style.display === "none") {
+        secret.style.display = "block";
+      } else {
+        secret.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

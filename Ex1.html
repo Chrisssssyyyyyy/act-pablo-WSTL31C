@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Show Image on Click</title>
+</head>
+<body>
+  <h1>Click the button for image</h1>
+
+  <button onclick="showImage()">Show Image</button>
+
+  <br><br>
+
+  <img id="myImage" src="building-9682225_1280.jpg" alt="My Image" style="display:none; width:300px;">
+
+  <script>
+    function showImage() {
+      document.getElementById("myImage").style.display = "block";
+    }
+  </script>
+</body>
+</html>
